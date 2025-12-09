@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | SyntecxHub</title>
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+    <section class="faq" aria-label="Frequently Asked Questions">
+        <div class="faq__header">
+            <div>
+                <h1 class="faq__title">Frequently Asked Questions</h1>
+                <p class="faq__subtitle">Quick answers to common questions about SyntecxHub.</p>
+            </div>
+        </div>
+
+        <ul class="accordion" role="list">
+            <li class="accordion__item" aria-expanded="false">
+                <button class="accordion__button" aria-controls="a1" aria-expanded="false">
+                    <p class="accordion__question">What is SyntecxHub?</p>
+                    <span class="accordion__icon">⌄</span>
+                </button>
+                <div class="accordion__panel" id="a1" role="region" aria-hidden="true">
+                    <p>SyntecxHub is a unified platform for managing content, collaboration, and support workflows with a focus on clarity and speed.</p>
+                </div>
+            </li>
+            <li class="accordion__item" aria-expanded="false">
+                <button class="accordion__button" aria-controls="a2" aria-expanded="false">
+                    <p class="accordion__question">Can I use SyntecxHub on mobile?</p>
+                    <span class="accordion__icon">⌄</span>
+                </button>
+                    <div class="accordion__panel" id="a2" role="region" aria-hidden="true">
+                        <p>Yes. The dashboard is responsive by default and optimized for phones and tablets so you can stay productive on the go.</p>
+                    </div>
+            </li>
+            <li class="accordion__item" aria-expanded="false">
+                <button class="accordion__button" aria-controls="a3" aria-expanded="false">
+                    <p class="accordion__question">How do I contact support?</p>
+                    <span class="accordion__icon">⌄</span>
+                </button>
+                <div class="accordion__panel" id="a3" role="region" aria-hidden="true">
+                    <p>You can reach our team via in-app chat or email us anytime at support@syntecxhub.com. Most requests are answered within one business day.</p>
+                </div>
+            </li>
+            <li class="accordion__item" aria-expanded="false">
+                <button class="accordion__button" aria-controls="a4" aria-expanded="false">
+                    <p class="accordion__question">Do you offer team onboarding?</p>
+                    <span class="accordion__icon">⌄</span>
+                </button>
+                <div class="accordion__panel" id="a4" role="region" aria-hidden="true">
+                    <p>We provide guided onboarding, best-practice templates, and live training sessions to help teams get set up fast.</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <script src="faq.js" defer></script>
+</body>
+</html>
